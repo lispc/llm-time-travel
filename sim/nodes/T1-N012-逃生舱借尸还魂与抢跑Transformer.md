@@ -4,7 +4,8 @@ parent: T1-N011
 choice_taken: "A2（全押AI创业·抢跑纯注意力架构，私募退居18%小股东）+ X+Y（黑箱物理续命+2016逃生舱权重移植）"
 date_range: "2016-07-01（研一结束）~ 2017-07-31（清华硕士毕业，24 岁，Transformer 纪元正式引爆）"
 timeline: T1
-status: awaiting_choice
+status: completed
+choice_made: "1A（$4,500万独立A轮）+ 2A（出海翻译写作SaaS+抢跑Scaling Law）+ 2C（同步启动自研12nm推理芯片）+ 3A（私人掏¥48万配24×1080Ti彻底物理脱钩）"
 ---
 
 # T1-N012：权重“借尸还魂”反超原机、提前 8 周引爆纯注意力架构，与 $1.5 亿估值的十字路口
